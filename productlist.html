@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <!-- Font Awesome 6.7.2 (Latest Free Version) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+        integrity="sha512-..." crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Product List</title>
+    <link rel="icon" type="image/x-icon" href="./car.svg">
+
+
+</head>
+
+<body>
+
+    <div class="container">
+        <div id="product"></div>
+        <div class="products" id="products"></div>
+    </div>
+
+
+    <script src="./index.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <script>
+
+        const products = [
+            {
+                id: 1,
+                name: "Maruthi Suzuki",
+                imagename:"suzuki",
+                cars: [
+                    {
+                        id: 1,
+                        name: "Maruthi Fronx",
+                        ex_price: 6.85,
+                        milage: "20-22",
+                        milageunit: "kmpl",
+                        power: "76-99",
+                        powerunit: "bhp",
+                        image: "fronx"
+                    },
+                    {
+                        id: 2,
+                        name: "Maruthi Baleno",
+                        ex_price: 5.99,
+                        milage: "22-30",
+                        milageunit: "kmpl",
+                        power: "76-88",
+                        powerunit: "bhp",
+                        image: "baleno"
+                    },
+                    {
+                        id: 3,
+                        name: "Maruthi Swift",
+                        ex_price: 5.79,
+                        milage: "20-22",
+                        milageunit: "kmpl",
+                        power: "66-80",
+                        powerunit: "bhp",
+                        image: "swift"
+                    },
+                    {
+                        id: 4,
+                        name: "Maruthi Dzire",
+                        ex_price: 6.26,
+                        milage: "24-25",
+                        milageunit: "kmpl",
+                        power: "66-80",
+                        powerunit: "bhp",
+                        image: "dzire"
+                    },
+                    {
+                        id: 5,
+                        name: "Maruthi Grand Vitara",
+                        ex_price: 10.77,
+                        milage: "19-27",
+                        milageunit: "kmpl",
+                        power: "87-114",
+                        powerunit: "bhp",
+                        image: "grand"
+                    },
+                    {
+                        id: 6,
+                        name: "Maruthi Brezza",
+                        ex_price: 8.26,
+                        milage: "17-25",
+                        milageunit: "kmpl",
+                        power: "87-102",
+                        powerunit: "bhp",
+                        image: "brezza"
+                    }
+                    ,
+                    {
+                        id: 7,
+                        name: "Maruthi Victoris",
+                        ex_price: 10.50,
+                        milage: "19-29",
+                        milageunit: "kmpl",
+                        power: "87-102",
+                        powerunit: "bhp",
+                        image: "victoris"
+                    },
+                    {
+                        id: 8,
+                        name: "Maruthi Wagon R",
+                        ex_price: 4.99,
+                        milage: "23-34",
+                        milageunit: "kmpl",
+                        power: "56-90",
+                        powerunit: "bhp",
+                        image: "wagon-r"
+                    },
+                    {
+                        id: 9,
+                        name: "Maruthi Ertiga",
+                        ex_price: 8.80,
+                        milage: "20-26",
+                        milageunit: "kmpl",
+                        power: "87-102",
+                        powerunit: "bhp",
+                        image: "ertiga"
+                    },
+                    {
+                        id: 10,
+                        name: "Maruthi Alto K10",
+                        ex_price: 3.70,
+                        milage: "24-33",
+                        milageunit: "kmpl",
+                        power: "56-68",
+                        powerunit: "bhp",
+                        image: "alto"
+                    },
+                    {
+                        id: 11,
+                        name: "Maruthi Alto XL6",
+                        ex_price: 11.52,
+                        milage: "20-26",
+                        milageunit: "kmpl",
+                        power: "87-102",
+                        powerunit: "bhp",
+                        image: "xl6"
+                    },
+                    {
+                        id: 12,
+                        name: "Maruthi Celerio",
+                        ex_price: 4.70,
+                        milage: "24-35",
+                        milageunit: "kmpl",
+                        power: "56-66",
+                        powerunit: "bhp",
+                        image: "celerio"
+                    },
+                    {
+                        id: 13,
+                        name: "Maruthi Jimny",
+                        ex_price: 12.32,
+                        milage: "16",
+                        milageunit: "kmpl",
+                        power: "103",
+                        powerunit: "bhp",
+                        image: "jimny"
+                    },
+                    {
+                        id: 14,
+                        name: "Maruthi S-Presso",
+                        ex_price: 3.50,
+                        milage: "24-32",
+                        milageunit: "kmpl",
+                        power: "56-68",
+                        powerunit: "bhp",
+                        image: "s-presso"
+                    },
+                    {
+                        id: 15,
+                        name: "Maruthi Invicto",
+                        ex_price: 24.97,
+                        milage: "23",
+                        milageunit: "kmpl",
+                        power: "186",
+                        powerunit: "bhp",
+                        image: "invicto"
+                    },
+                    {
+                        id: 16,
+                        name: "Maruthi Eeco",
+                        ex_price: 5.21,
+                        milage: "19-26",
+                        milageunit: "kmpl",
+                        power: "71-81",
+                        powerunit: "bhp",
+                        image: "eeco"
+                    }
+                ],
+            },
+            {
+                id: 2,
+                name: "Tata",
+                cars: [
+                    {
+                        id: 1,
+                        name: "Tata Nexon",
+                        ex_price: 6.85,
+                        milage: "20-22",
+                        milageunit: "kmpl",
+                        power: "76-99",
+                        powerunit: "bhp",
+                        image: "fronx"
+                    },
+                    {
+                        id: 2,
+                        name: "Tata Punch",
+                        ex_price: 6.85,
+                        milage: "20-22",
+                        milageunit: "kmpl",
+                        power: "76-99",
+                        powerunit: "bhp",
+                        image: "fronx"
+                    },
+                    {
+                        id: 3,
+                        name: "Tata Sierra",
+                        ex_price: 6.85,
+                        milage: "20-22",
+                        milageunit: "kmpl",
+                        power: "76-99",
+                        powerunit: "bhp",
+                        image: "fronx"
+                    },
+                    {
+                        id: 4,
+                        name: "Tata Tiago",
+                        ex_price: 6.85,
+                        milage: "20-22",
+                        milageunit: "kmpl",
+                        power: "76-99",
+                        powerunit: "bhp",
+                        image: "fronx"
+                    }
+                ]
+            },
+            {
+                id: 3,
+                name: "Mahindra",
+                cars: [
+                    {
+                        id: 1,
+                        name: "Mahindra XUV 7XO",
+                        ex_price: 6.85,
+                        milage: "20-22",
+                        milageunit: "kmpl",
+                        power: "76-99",
+                        powerunit: "bhp",
+                        image: "fronx"
+                    },
+                    {
+                        id: 2,
+                        name: "Mahindra Scorpio N",
+                        ex_price: 6.85,
+                        milage: "20-22",
+                        milageunit: "kmpl",
+                        power: "76-99",
+                        powerunit: "bhp",
+                        image: "fronx"
+                    },
+                    {
+                        id: 3,
+                        name: "Mahindra XUV 3XO",
+                        ex_price: 6.85,
+                        milage: "20-22",
+                        milageunit: "kmpl",
+                        power: "76-99",
+                        powerunit: "bhp",
+                        image: "fronx"
+                    },
+                    {
+                        id: 4,
+                        name: "Mahindra Thar ROXX",
+                        ex_price: 6.85,
+                        milage: "20-22",
+                        milageunit: "kmpl",
+                        power: "76-99",
+                        powerunit: "bhp",
+                        image: "fronx"
+                    },
+                    {
+                        id: 5,
+                        name: "Mahindra BE 6",
+                        ex_price: 6.85,
+                        milage: "20-22",
+                        milageunit: "kmpl",
+                        power: "76-99",
+                        powerunit: "bhp",
+                        image: "fronx"
+                    }
+                ]
+            }
+        ];
+
+        const params = new URLSearchParams(window.location.search);
+
+        const productId = Number(params.get("id")) || 1;
+
+
+        // find matching brand
+        const product = products.find(p => p.id === productId);
+
+
+        // safety check
+        if (!product) {
+            document.body.innerHTML = "<h1>Product Not Found</h1>";
+        }
+
+        else {
+
+            // brand title
+            document.getElementById("product").innerHTML = `
+                <div class="container my-4">
+                    <h1>${product.name}</h1>
+                </div>
+            `;
+
+
+            // car cards
+            const html2 = product.cars.map(car => {
+                return `
+                    <div class="border m-3 p-3 rounded-3">
+                        <div class="row g-0">
+                            
+                            <div class="col-3">
+                                <img class="" height="80%" width="80%" alt="${car.name}" src="./assets/images/cars/suzuki/${car.image}.avif"/>
+                            </div>
+
+                            <div class="col">
+
+                                <h4>${car.name}</h4>
+
+                                <p class="text-secondary">
+                                     ${car.milage} ${car.milageunit} | ${car.power} ${car.powerunit}
+                                </p>
+
+                                <div class="fw-bold">Rs. ${car.ex_price} Lakh <span class="fw-normal text-secondary">Onwards</span></div>
+                                <div class="py-2 fs-6 text-secondary">Avg. Ex-Showroom price</div>
+
+                                <button class="btn btn-outline-secondary">
+                                    Check On Road Price
+                                </button>
+                                <a href="productdetail.html?brand=${product.id}&car=${car.id}">
+                                    <button  class="btn btn-outline-success">View Details</button>
+                                </a>
+                            </div>
+                        </div>
+                    
+
+                    </div>
+                `;
+
+            }).join("");
+
+
+            // insert cards
+            document.getElementById("products").innerHTML = html2;
+        }
+
+    </script>
+
+</body>
+
+</html>
